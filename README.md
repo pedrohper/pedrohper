@@ -15,7 +15,7 @@ Desenvolvedor em formação, graduando em **Sistemas de Informação** e entusia
 
 ### 🚀 Destaques no GitHub
 
-- 🛸 [rick-and-morty-wiki](https://github.com/pedrohper/rick-and-morty-wiki) — SPA em JS Vanilla consumindo API REST com busca dinâmica, filtros, paginação e navegação por parâmetros de URL.
+- 🛸 [rick-and-morty-wiki]([https://github.com/pedrohper/rick-and-morty-wiki](https://pedrohper.github.io/Rick_and_Morty_Wiki/pages/characters.html)) — SPA em JS Vanilla consumindo API REST com busca dinâmica, filtros, paginação e navegação por parâmetros de URL.
 - 📚 [estudos-e-exercicios](https://github.com/pedrohper/estudos-e-exercicios) — Monorepo organizado com desafios de lógica, projetos de cursos e práticas em C, Python e JS.
 
 ---
