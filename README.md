@@ -29,5 +29,5 @@ Desenvolvedor em formação, graduando em **Sistemas de Informação** e entusia
 ---
 
 📬 **Vamos trocar uma ideia?**
-- **LinkedIn:** [Pedro Henrique]((https://www.linkedin.com/in/pedro-henrique-pereira-0830a3226/))
+- **LinkedIn:** [Pedro Henrique Pereira](https://www.linkedin.com/in/pedro-henrique-pereira-0830a3226/)
 - **GitHub:** [@pedrohper](https://github.com/pedrohper)
