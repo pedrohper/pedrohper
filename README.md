@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:6d28d9,100:f59e0b&height=210&section=header&text=Pedro%20Henrique&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%E2%80%A2%20Full-Stack%20%26%20UX%2FUI%20Design&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Banner Pedro Henrique" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=F59E0B&center=true&vCenter=true&width=640&lines=%E3%82%B4%E3%82%B4%E3%82%B4%E3%82%B4+Kono+Pedro+ni+wa+yume+ga+aru!;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Docker;Unindo+Engenharia+de+Software%2C+IA+e+UX%2FUI+Design" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=F59E0B&center=true&vCenter=true&width=640&lines=Desenvolvedor+Full-Stack+%26+Entusiasta+de+UX%2FUI;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Docker;Unindo+Engenharia+de+Software%2C+IA+e+Design" alt="Typing SVG" />
   </a>
 
   <p>
@@ -18,28 +18,16 @@
 
 ---
 
-## 「ゴゴゴゴ」 Sobre mim
+## 👋 Sobre mim
 
 Olá! Eu sou o **Pedro Henrique**, graduando em **Sistemas de Informação** e desenvolvedor focado em construir produtos digitais completos — do **design de interface (UX/UI)** à **arquitetura de back-end, automações e deploy em homelab**.
 
-> *"Yare yare daze..."* — código sem propósito e interface sem usabilidade não servem. Meu foco é transformar ideias complexas em aplicações limpas, rápidas e intuitivas.
+> Meu foco é unir engenharia de software e design de interfaces para transformar ideias complexas em aplicações limpas, rápidas e intuitivas.
 
 - 🔭 Atualmente desenvolvendo o **[Tostão](https://github.com/pedrohper/tostao-prototipo)** e evoluindo o **[Anki Studio](https://github.com/pedrohper/Anki-Studio)**
 - 🧠 Explorando integrações práticas com **LLMs**, automações (**n8n**) e infraestrutura self-hosted com **Docker**
 - 🎨 Apaixonado por **Design Systems**, **Usabilidade (UX)** e **Arquitetura Limpa**
 - 🇨🇦 Construindo base sólida em software para projetos globais e mercado internacional
-
----
-
-## ⭐ Stand Profile
-
-```text
-  STAND USER : Pedro Henrique (@pedrohper)
-  STAND NAME : 「 CODE REQUIEM 」              ゴゴゴゴ
-  ABILITY    : Transformar café e ideias em sistemas full-stack funcionais.
-
-  [ Power: A ]  [ Speed: A ]  [ Range: B ]  [ Stamina: A ]  [ Precision: A ]  [ Potential: ∞ ]
-```
 
 ---
 
@@ -100,10 +88,6 @@ Olá! Eu sou o **Pedro Henrique**, graduando em **Sistemas de Informação** e d
 
 <div align="center">
 
-```text
-  ◀══ To Be Continued ══┃\│/
-```
-
-<sub>Feito por <a href="https://github.com/pedrohper">Pedro Henrique</a> · <i>"Arigato, Gyro."</i></sub>
+<sub>Feito por <a href="https://github.com/pedrohper">Pedro Henrique</a></sub>
 
 </div>
