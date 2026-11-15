@@ -1,23 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:6d28d9,100:f59e0b&height=210&section=header&text=Pedro%20Henrique&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%E2%80%A2%20Full-Stack%20%26%20UX%2FUI%20Design&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Banner Pedro Henrique" />
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=F59E0B&center=true&vCenter=true&width=640&lines=Desenvolvedor+Full-Stack+%26+Entusiasta+de+UX%2FUI;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Docker;Unindo+Engenharia+de+Software%2C+IA+e+Design" alt="Typing SVG" />
-  </a>
-
-  <p>
-    <a href="https://www.linkedin.com/in/pedro-henrique-pereira-0830a3226/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://github.com/pedrohper">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=pedrohper&label=Visualiza%C3%A7%C3%B5es&color=6d28d9&style=for-the-badge" alt="Profile Views" />
-  </p>
-</div>
-
----
-
 ## 👋 Sobre mim
 
 Olá! Eu sou o **Pedro Henrique**, graduando em **Sistemas de Informação** e desenvolvedor focado em construir produtos digitais completos — do **design de interface (UX/UI)** à **arquitetura de back-end, automações e deploy em homelab**.
