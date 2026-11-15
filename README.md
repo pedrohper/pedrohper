@@ -56,18 +56,3 @@ Olá! Eu sou o **Pedro Henrique**, graduando em **Sistemas de Informação** e d
 | 🛸 [**Rick and Morty Wiki**](https://github.com/pedrohper/rick-and-morty-wiki) | SPA consumindo API REST com busca dinâmica, filtros em tempo real, paginação e navegação por URL ([Demo](https://pedrohper.github.io/Rick_and_Morty_Wiki/pages/characters.html)). | `JavaScript` `HTML5` `CSS3 Grid` |
 
 ---
-
-## 📊 Estatísticas no GitHub
-
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=pedrohper&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f59e0b&icon_color=a855f7&text_color=e2e8f0&border_radius=10&locale=pt-br" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrohper&layout=compact&hide_border=true&bg_color=0d1117&title_color=f59e0b&text_color=e2e8f0&border_radius=10&locale=pt-br" alt="Top Languages" />
-</div>
-
----
-
-<div align="center">
-
-<sub>Feito por <a href="https://github.com/pedrohper">Pedro Henrique</a></sub>
-
-</div>
