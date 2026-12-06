@@ -1,10 +1,9 @@
 ## 👋 Sobre mim
 
-Olá! Eu sou o **Pedro Henrique**, graduando em **Sistemas de Informação** e desenvolvedor focado em construir produtos digitais completos — do **design de interface (UX/UI)** à **arquitetura de back-end, automações e deploy em homelab**.
+Olá! Eu sou o **Pedro Henrique**, graduando em **Sistemas de Informação** e desenvolvedor focado em construir produtos digitais completos, do **design de interface (UX/UI)** à **arquitetura de back-end, automações e deploy em homelab**.
 
 > Meu foco é unir engenharia de software e design de interfaces para transformar ideias complexas em aplicações limpas, rápidas e intuitivas.
 
-- 🔭 Atualmente desenvolvendo o **[Tostão](https://github.com/pedrohper/tostao-prototipo)** e evoluindo o **[Anki Studio](https://github.com/pedrohper/Anki-Studio)**
 - 🧠 Explorando integrações práticas com **LLMs**, automações (**n8n**) e infraestrutura self-hosted com **Docker**
 - 🎨 Apaixonado por **Design Systems**, **Usabilidade (UX)** e **Arquitetura Limpa**
 - 🇨🇦 Construindo base sólida em software para projetos globais e mercado internacional
